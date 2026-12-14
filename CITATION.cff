@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the WISCA-H manuscript and the original WISCA paper."
+title: "WISCA-H: Hierarchical class-level explanation prototypes"
+type: software
+authors:
+  - family-names: Banegas-Luna
+    given-names: Antonio Jesus
+  - family-names: Perez-Sanchez
+    given-names: Horacio
+  - family-names: Martinez-Cortes
+    given-names: Carlos
+version: 1.0.0
+date-released: 2026-12-14

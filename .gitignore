@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# Data and generated results are intentionally not versioned.
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Large ML/XAI artifacts
+*.keras
+*.h5
+*.npz
+*.npy
+*.mat
+*.xlsx
+
+# Logs / temporary files
+*.log
+*.tmp

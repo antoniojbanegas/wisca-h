@@ -1,0 +1,17 @@
+group,method,datasets,random_adjusted_aopc_mean
+correct,Class Mean,7,0.13825964560475235
+correct,Local Mean,7,0.17413118442510053
+correct,WISCA-H confidence,7,0.13909151972541645
+correct,WISCA-H selected (confidence_margin),1,0.1983608642778721
+correct,WISCA-H selected (explainer_agreement),2,0.146410163324572
+correct,WISCA-H selected (predictive_certainty),2,0.11288649102782074
+correct,WISCA-H selected (prototype_similarity),1,0.08371431321419663
+correct,WISCA-H selected (uniform),1,0.1718555609625403
+misclassified,Class Mean,7,0.11094276044026767
+misclassified,Local Mean,7,0.2078539841466098
+misclassified,WISCA-H confidence,7,0.11074289398483507
+misclassified,WISCA-H selected (confidence_margin),1,0.12164681999617652
+misclassified,WISCA-H selected (explainer_agreement),2,0.11240283686391195
+misclassified,WISCA-H selected (predictive_certainty),2,0.11144144270461201
+misclassified,WISCA-H selected (prototype_similarity),1,0.11941678751027211
+misclassified,WISCA-H selected (uniform),1,0.09656459288044061
